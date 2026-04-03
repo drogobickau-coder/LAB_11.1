@@ -1,5 +1,18 @@
+# Visual Studio
 .vs/
-x64/
-Debug/
-Release/
+*.user
+*.suo
 *.ipch
+*.pdb
+*.exe
+*.ilk
+*.log
+*.tlog
+*.idb
+*.dll
+*.exp
+*.lib
+*.obj
+*.iobj
+*.ipdb
+*.iobj
